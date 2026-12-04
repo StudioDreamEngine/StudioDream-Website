@@ -1,12 +1,35 @@
 * {
     padding: 0;
     margin: 0;
+
+    --primary: #272542
 }
 
 body {
-    background-color: #272542;
+    background-color: var(--primary);
+    overflow: hidden;
 }
 
-p, h1, h2 {
+button:hover {
+    cursor:pointer;
+}
+
+p, h1, h2, h3 {
     color: white;
+    font-family: sans-serif;
+}
+
+h1, h2, h3, sub {
+    width: 100%;
+    text-align: center;
+}
+
+h1 { font-size: 3em; }
+h2 { font-size: 2em; }
+h3 { font-size: 0.8em; }
+p { font-size: 1em; }
+
+h3 {
+    color: lightgray !important;
+    opacity: 0.5;
 }
