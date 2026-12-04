@@ -42,8 +42,8 @@
 
 <div>
     <h2>Konadi</h2>
-    <img alt="Hiiiii :3" id="dev-icon" src={Konadi} />
-    <p>Main tester, Launcher developer</p>
+    <img alt="hiiiii :3" id="dev-icon" src={Konadi} /> // TODO: icon
+    <p>Main tester, Launcher developer and general support</p>
 </div>
 
 
