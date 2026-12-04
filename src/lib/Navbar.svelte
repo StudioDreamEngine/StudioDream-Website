@@ -11,6 +11,8 @@
 
     <button onclick={() => goto("/")}>Home</button>
     <button onclick={() => goto("/downloads")}>Download</button>
+    <button onclick={() => window.location = "https://github.com/StudioDreamEngine/StudioDream"}>GitHub</button>
+    <button onclick={() => goto("/team")}>The Team</button>
 </nav>
 
 <style>
@@ -18,14 +20,14 @@
         margin: 0.5em;
         width: fit-content;
 
-        padding-left: 2em;
-        padding-right: 2em;
+        padding-left: 1em;
+        padding-right: 1em;
 
         border-radius: 10vw;
         border-color: transparent;
 
         background-color: rgba(0,0,0,0.2);
-        font-size: 1.8em;
+        font-size: 1.5em;
         color: white;
     }
 
