@@ -42,7 +42,7 @@
 
 <div>
     <h2>Konadi</h2>
-    <img alt="hiiiii :3" id="dev-icon" src={Konadi} /> // TODO: icon
+    <img alt="hiiiii :3" id="dev-icon" src={Konadi} /> 
     <p>Main tester, Launcher developer and general support</p>
 </div>
 
@@ -51,12 +51,15 @@
 div {
   width:50%;
   margin:5%;
-
   transform: translateX(40%);
   border-radius: 1vw;
   border-color: transparent;
+  text-align: center;
+  border-width:3px;
+  border-style:solid;
+  border-color:rgba(0,0,0,0.2);
 
-    background-color: rgba(0,0,0,0.2);
+  background-color: rgba(0,0,0,0.2);
 }
 
 button {
@@ -76,18 +79,18 @@ button {
     width:50%;
     height:50%;
     margin:5%;
-
+    
     position: relative;
 
-    transform: translateX(40%);
 }
 nav {
-
-    margin:3%;
+    width:100%;
+    height:50%;
     border-radius: 10vw;
     border-color: transparent;
-
+    text-align: center;
     background-color: rgba(0,0,0,0.2);
+    position: relative;
 }
 p {
     
