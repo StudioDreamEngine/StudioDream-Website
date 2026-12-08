@@ -24,11 +24,11 @@
         </button>
 
         <button id="socials" onclick={() => window.location = "https://bsky.app/profile/itsmikl.bsky.social"}>
-          <img id="socials_img" alt="Twitter" src={BlueskyIcon}/>  
+          <img id="socials_img" alt="Bluesky" src={BlueskyIcon}/>  
         </button>
 
         <button id="socials" onclick={() => window.location = "https://github.com/Milk2010"}>
-          <img id="socials_img" alt="Twitter" src={GithubIcon}/>  
+          <img id="socials_img" alt="GitHub" src={GithubIcon}/>  
         </button>
     </nav>
 
@@ -41,9 +41,20 @@
 </div>
 
 <div>
-    <h2>Konadi</h2>
+    <h2>konadi</h2>
     <img alt="hiiiii :3" id="dev-icon" src={Konadi} /> 
     <p>Main tester, Launcher developer and general support</p>
+
+    <nav>
+        <h2>Socials:</h2>
+
+        <button id="socials" onclick={() => window.location = "https://bsky.app/profile/konadi.bsky.social"}>
+          <img id="socials_img" alt="Bluesky" src={BlueskyIcon}/>  
+        </button>
+        <button id="socials" onclick={() => window.location = "https://github.com/konadii"}>
+          <img id="socials_img" alt="GitHub" src={GithubIcon}/>  
+        </button>
+    </nav>
 </div>
 
 
