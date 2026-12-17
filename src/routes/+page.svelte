@@ -1,3 +1,5 @@
+<title>Welcome</title>
+
 <h1>Welcome to StudioDream!</h1>
 <h3>Current Version: 0.10 (Early Riser)</h3>
 

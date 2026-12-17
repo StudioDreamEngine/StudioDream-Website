@@ -9,6 +9,8 @@
     import BlueskyIcon from '#lib/assets/Socials/Bluesky.png';
 </script>
 
+<title>The team</title>
+
 <h1>The Team</h1>
 <h3>Yup! we made this work! everythin!</h3>
 

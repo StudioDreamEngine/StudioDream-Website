@@ -5,6 +5,8 @@
     import Window from '#lib/assets/OS/Window.png';
 </script>
 
+<title>Download</title>
+
 <h1>Downloads</h1>
 <p>Download latest StudioDream release here!</p>
 

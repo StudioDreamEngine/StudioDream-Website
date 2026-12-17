@@ -1,7 +1,10 @@
+
 <script lang="ts">
 	import { page } from '$app/state';
     import ErrorImage from '#lib/assets/Errors/Someone.png';
 </script>
+
+<title>{page.status}</title>
 
 <h2>{page.status}</h2>
 <div>
