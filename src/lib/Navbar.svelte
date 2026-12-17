@@ -11,8 +11,9 @@
 
     <button onclick={() => goto("/")}>Home</button>
     <button onclick={() => goto("/downloads")}>Download</button>
-    <button onclick={() => window.location = "https://github.com/StudioDreamEngine/StudioDream"}>GitHub</button>
+    <button onclick={() => window.location = "https://docs.studiodream.dev/"}>Documentation</button>
     <button onclick={() => goto("/team")}>The Team</button>
+    <button onclick={() => window.location = "https://github.com/StudioDreamEngine/StudioDream"}>GitHub</button>
 </nav>
 
 <style>
