@@ -17,7 +17,7 @@ jobs:
         run: ls build
       - name: Upload
         env:
-          STEY_HOSTING_TOKEN: ${{ secrets.STEY_HOSTING_TOKEN }}
+          STEY_HOSTING_TOKEN: ${{ secrets.HOSTING_TOKEN }}
         run: |
           cd build
           curl --fail-with-body --show-error --request POST --url https://stey.games/api/v1/hosting/deploy --header "Authorization: Bearer $STEY_HOSTING_TOKEN" --header "Content-Type: application/zip" --data-binary @build.zip
