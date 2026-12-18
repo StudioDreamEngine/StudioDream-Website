@@ -8,5 +8,10 @@ jobs:
         uses: actions/checkout@v6
       - name: Install Dependencies
         run: npm install
+      - name: Build Site
+        run: |
+          npm run build
+          cd build
+          zip -r ./site.zip .
       - name: List test
         run: ls
