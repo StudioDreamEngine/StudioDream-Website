@@ -13,5 +13,11 @@ jobs:
           npm run build
           cd build
           zip -r ./site.zip .
-      - name: List test
-        run: ls
+      - name: Check
+        run: ls build
+      - name: Upload
+        env:
+          STEY_HOSTING_TOKEN: ${{ secrets.STEY_HOSTING_TOKEN }}
+        run: |
+          cd build
+          curl --fail-with-body --show-error --request POST --url https://stey.games/api/v1/hosting/deploy --header "Authorization: Bearer $STEY_HOSTING_TOKEN" --header "Content-Type: application/zip" --data-binary @build.zip
