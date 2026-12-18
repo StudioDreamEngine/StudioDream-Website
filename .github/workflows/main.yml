@@ -9,12 +9,11 @@ jobs:
       - name: Install Dependencies
         run: npm install
       - name: Build Site
+        run: npm run build
+      - name: Zip
         run: |
-          npm run build
           cd build
-          zip -r ./site.zip .
-      - name: Check
-        run: ls build
+          zip -r ./build.zip .
       - name: Upload
         env:
           STEY_HOSTING_TOKEN: ${{ secrets.HOSTING_TOKEN }}
