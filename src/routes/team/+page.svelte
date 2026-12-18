@@ -1,7 +1,6 @@
 <script>
     import Mikl from '#lib/assets/TeamIcons/Mikl.png';
     import Bloctans from '#lib/assets/TeamIcons/Bloctans.png';
-    import Konadi from '#lib/assets/TeamIcons/Konadi.png';
 
     import TwitterIcon from '#lib/assets/Socials/Twitter.png';
     import TumblrIcon from '#lib/assets/Socials/Tumblr.png';
@@ -12,86 +11,105 @@
 <h1>The Team</h1>
 <h3>Yup! we made this work! everythin!</h3>
 
-<div>
+<div class="dev-container center-horizontal">
     <h2>Mikl</h2>
-    <img alt="Its me! Mikl!" id="dev-icon" src={Mikl} />
+    <img alt="Its me! Mikl!" class="dev-icon" src={Mikl} />
     <p>Project artist, Mascot desing, Concept artist</p>
 
-    <nav>
-        <h2>Socials:</h2>
-        <button id="socials" onclick={() => window.location = "https://x.com/Its_Mikl"}>
-          <img id="socials_img" alt="Twitter" src={TwitterIcon}/>  
-        </button>
+    <div class="socials center-horizontal">
+        <h2>Socials</h2>
+        <div class="socials-inner">
+            <a href="https://x.com/Its_Mikl">
+                <img alt="Twitter" src={TwitterIcon}/>  
+            </a>
 
-        <button id="socials" onclick={() => window.location = "https://bsky.app/profile/itsmikl.bsky.social"}>
-          <img id="socials_img" alt="Twitter" src={BlueskyIcon}/>  
-        </button>
+            <a href="https://bsky.app/profile/itsmikl.bsky.social">
+                <img alt="Twitter" src={BlueskyIcon}/>  
+            </a>
 
-        <button id="socials" onclick={() => window.location = "https://github.com/Milk2010"}>
-          <img id="socials_img" alt="Twitter" src={GithubIcon}/>  
-        </button>
-    </nav>
+            <a href="https://github.com/Milk2010">
+                <img alt="Twitter" src={GithubIcon}/>  
+            </a>
+        </div>
+    </div>
 
 </div>
 
-<div>
+<div class="dev-container center-horizontal">
     <h2>Bloctans</h2>
-    <img alt="Sup" id="dev-icon" src={Bloctans} />
+    <img alt="Sup" class="dev-icon" src={Bloctans} />
     <p>Project coder, basically made everything happend</p>
 </div>
 
-<div>
+<div class="dev-container center-horizontal">
     <h2>Konadi</h2>
-    <img alt="hiiiii :3" id="dev-icon" src={Konadi} /> // TODO: icon
+    <img alt="hiiiii :3" class="dev-icon"/> <!--TODO: icon-->
     <p>Main tester, Launcher developer and general support</p>
 </div>
 
 
 <style>
-div {
-  width:50%;
-  margin:5%;
+    .dev-container {
+        border-radius: 2em;
+        border-color: transparent;
 
-  transform: translateX(40%);
-  border-radius: 1vw;
-  border-color: transparent;
+        padding: 2em;
+        margin-top: 2em;
+        margin-bottom: 2em;
 
-    background-color: rgba(0,0,0,0.2);
-}
+        background-color: rgba(0,0,0,0.2);
+    }
 
-button {
-    border-color: transparent;
-    background-color: rgba(0,0,0,0);
-}
+    .dev-container > * {
+        margin-bottom: 1em;
+    }
 
-#socials {
-    width: 5em;
-    height: 5em;
-}
-#socials_img {
-    width:100%;
-  height:100%;
-}
-#dev-icon {
-    width:50%;
-    height:50%;
-    margin:5%;
+    .center-horizontal {
+        position: relative;
 
-    position: relative;
+        width: 50%;
+        left: 50%;
+        transform: translateX(-50%);
+    }
 
-    transform: translateX(40%);
-}
-nav {
+    .socials-inner a {
+        width: 5em;
+        padding: 0.5em;
+    }
 
-    margin:3%;
-    border-radius: 10vw;
-    border-color: transparent;
+    .socials-inner a img {
+        width: 100%;
+        height: 100%;
+    }
 
-    background-color: rgba(0,0,0,0.2);
-}
-p {
-    
-    transform: translateX(50%);
-    width:50%;
-}
+    .dev-icon {
+        width:50%;
+        height:50%;
+
+        position: relative;
+
+        transform: translateX(50%);
+    }
+
+    .socials-inner {
+        width: 100%;
+
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .socials {
+        width: 50%;
+        border-radius: 1em;
+        border-color: transparent;
+
+        background-color: rgba(0,0,0,0.2);
+    }
+
+    p {        
+        text-align: center;
+        width:100%;
+    }
 </style>

@@ -19,7 +19,6 @@
 <main onscroll={UpdateScroll}>
 	<div id="main-inner">
 		<Banner />
-
 		{@render children()}
 	</div>
 </main>
@@ -29,7 +28,9 @@
 <style>
 	main {
 		height: 100vh;
-		overflow: scroll;
+
+		overflow-x: hidden;
+		overflow-y: scroll;
 	}
 
 	@media screen and (max-width: 100em) {

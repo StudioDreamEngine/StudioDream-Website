@@ -33,3 +33,11 @@ h3 {
     color: lightgray !important;
     opacity: 0.5;
 }
+
+a {
+    color: lightgray;
+}
+
+a:visited {
+    color: darkgrey !important;
+}
