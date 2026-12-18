@@ -4,7 +4,9 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-      - name: Test
-        run: | 
-          echo Hello World!
-          ls
+      - name: Checkout
+        uses: actions/checkout@v6
+      - name: Install Dependencies
+        run: npm install
+      - name: List test
+        run: ls
