@@ -8,6 +8,8 @@
     import BlueskyIcon from '#lib/assets/Socials/Bluesky.png';
 </script>
 
+<title>The team</title>
+
 <h1>The Team</h1>
 <h3>Yup! we made this work! everythin!</h3>
 
@@ -22,7 +24,6 @@
             <a href="https://x.com/Its_Mikl">
                 <img alt="Twitter" src={TwitterIcon}/>  
             </a>
-
             <a href="https://bsky.app/profile/itsmikl.bsky.social">
                 <img alt="Twitter" src={BlueskyIcon}/>  
             </a>
@@ -41,10 +42,21 @@
     <p>Project coder, basically made everything happend</p>
 </div>
 
-<div class="dev-container center-horizontal">
-    <h2>Konadi</h2>
-    <img alt="hiiiii :3" class="dev-icon"/> <!--TODO: icon-->
+<div>
+    <h2>konadi</h2>
+    <img alt="hiiiii :3" id="dev-icon" /> 
     <p>Main tester, Launcher developer and general support</p>
+
+    <nav>
+        <h2>Socials:</h2>
+
+        <a href="https://bsky.app/profile/konadi.bsky.social">
+          <img id="socials_img" alt="Bluesky" src={BlueskyIcon}/>  
+        </a>
+        <a href="https://github.com/konadii">
+          <img id="socials_img" alt="GitHub" src={GithubIcon}/>  
+        </a>
+    </nav>
 </div>
 
 
@@ -52,7 +64,13 @@
     .dev-container {
         border-radius: 2em;
         border-color: transparent;
+        text-align: center;
+        border-width:3px;
+        border-style:solid;
+        border-color:rgba(0,0,0,0.2);
 
+        background-color: rgba(0,0,0,0.2);
+        
         padding: 2em;
         margin-top: 2em;
         margin-bottom: 2em;
@@ -85,10 +103,6 @@
     .dev-icon {
         width:50%;
         height:50%;
-
-        position: relative;
-
-        transform: translateX(50%);
     }
 
     .socials-inner {
