@@ -10,6 +10,12 @@ body {
     overflow: hidden;
 }
 
+.horiz-center {
+    position: relative;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
 button:hover {
     cursor:pointer;
 }
@@ -24,7 +30,7 @@ h1, h2, h3, sub {
     text-align: center;
 }
 
-h1 { font-size: 3em; }
+h1 { font-size: 4em; }
 h2 { font-size: 2em; }
 h3 { font-size: 0.8em; }
 p { font-size: 1em; }

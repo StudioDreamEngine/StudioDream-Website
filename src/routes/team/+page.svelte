@@ -13,12 +13,12 @@
 <h1>The Team</h1>
 <h3>Yup! we made this work! everythin!</h3>
 
-<div class="dev-container center-horizontal">
+<div class="dev-container horiz-center">
     <h2>Mikl</h2>
     <img alt="Its me! Mikl!" class="dev-icon" src={Mikl} />
     <p>Project artist, Mascot desing, Concept artist</p>
 
-    <div class="socials center-horizontal">
+    <div class="socials horiz-center">
         <h2>Socials</h2>
         <div class="socials-inner">
             <a href="https://x.com/Its_Mikl">
@@ -36,7 +36,7 @@
 
 </div>
 
-<div class="dev-container center-horizontal">
+<div class="dev-container horiz-center">
     <h2>Bloctans</h2>
     <img alt="Sup" class="dev-icon" src={Bloctans} />
     <p>Project coder, basically made everything happend</p>
@@ -69,25 +69,17 @@
         border-style:solid;
         border-color:rgba(0,0,0,0.2);
 
+        width: 50%;
+
         background-color: rgba(0,0,0,0.2);
         
         padding: 2em;
         margin-top: 2em;
         margin-bottom: 2em;
-
-        background-color: rgba(0,0,0,0.2);
     }
 
     .dev-container > * {
         margin-bottom: 1em;
-    }
-
-    .center-horizontal {
-        position: relative;
-
-        width: 50%;
-        left: 50%;
-        transform: translateX(-50%);
     }
 
     .socials-inner a {

@@ -3,68 +3,111 @@
 
     import Tux from '#lib/assets/OS/Tux.png';
     import Window from '#lib/assets/OS/Window.png';
+
+    /**
+	 * @param {string} url
+	 */
+    function OpenInNewTab(url) {
+        // @ts-ignore
+        window.open(url, '_blank').focus();
+    }
 </script>
 
 <title>Download</title>
 
 <h1>Downloads</h1>
-<<<<<<< HEAD
-<br />
+<p>Download the latest StudioDream release here!</p>
+<br /><br /><br />
 
-<p>You can find the latest release <a href="https://github.com/StudioDreamEngine/StudioDream/releases/latest">here</a></p>
-=======
-<p>Download latest StudioDream release here!</p>
+<h2>Launcher Downloads</h2>
 
-<center>
-    <nav>
+<div class="layout horiz-center">
+    <button class="download-button" onclick={() => {
+        OpenInNewTab("https://github.com/StudioDreamEngine/StudioDreamLauncher/releases/latest/download/StudioDreamLauncher-Windows.zip")
+    }}>
         <img src={Window} /> 
-        <p>Windows launcher</p>
-        <button onclick={() => window.location = "https://github.com/StudioDreamEngine/StudioDreamLauncher/releases/latest/download/StudioDreamLauncher-Windows.zip"}>Download</button>
-    </nav>
-    <nav>
+        <p>Windows Launcher</p>
+    </button>
+    <button class="download-button" onclick={() => {
+        OpenInNewTab("https://github.com/StudioDreamEngine/StudioDreamLauncher/releases/latest/download/StudioDreamLauncher-Linux.AppImage")
+    }}>
         <img src={Tux} /> 
-        <p>Linux launcher</p>
-        <button onclick={() => window.location = "https://github.com/StudioDreamEngine/StudioDreamLauncher/releases/latest/download/StudioDreamLauncher-Linux.AppImage"}>Download</button>
-    </nav>
-</center>
+        <p>Linux Launcher</p>
+    </button>
+</div>
+
+<br /><br /><br />
+<h2>Latest Release</h2>
+
+<div class="layout horiz-center">
+    <button class="download-button" onclick={() => {
+        OpenInNewTab("https://github.com/StudioDreamEngine/StudioDream/releases/latest/download/StudioDream-Windows.zip")
+    }}>
+        <img src={Window} /> 
+        <p>Windows</p>
+    </button>
+    <button class="download-button" onclick={() => {
+        OpenInNewTab("https://github.com/StudioDreamEngine/StudioDream/releases/latest/download/StudioDream-Linux.AppImage")
+    }}>
+        <img src={Tux} /> 
+        <p>Linux</p>
+    </button>
+</div>
 
 <style>
-p {
-    text-align: center;
-    margin:1%;
-    font-size: 2em;
-}
+    p {
+        text-align: center;
+    }
 
-button {
-    border-radius: 10vw;
-    border-color: transparent;
+    button p {
+        font-size: 1vw;
+    }
 
-    background-color: rgba(0,0,0,0.5);
-    font-size: 2em;
-    color: white;
-}
+    button {
+        border-radius: 10vw;
+        border-color: transparent;
 
-center {
-    transform: translateX(11.5%);
-    display: flex;
-}
-nav {
-    margin:1%;
-    text-align: center;
-    width: 30vw;
-    border-radius: 1vw;
-    border-color: transparent;
-    border-width:3px;
-    border-style:solid;
-    border-color:rgba(0,0,0,0.2);
-    background-color: rgba(0,0,0,0.2);
-}
-button {
-    text-align: center;
-}
-img {
-   scale: 50%;
-   text-align: center;
-}
+        background-color: rgba(0,0,0,0.5);
+        font-size: 2em;
+        color: white;
+    }
+
+    .layout {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .download-button {
+        margin: 1em;
+        padding: 1em;
+
+        text-align: center;
+        width: 18vw;
+        
+        border: 3px solid rgba(0,0,0,0.2); 
+        border-radius: 1em;
+    }
+
+    .download-button {
+        background-color: rgba(0,0,0,0.2);
+        transition: 0.1s;
+    }
+
+    .download-button:hover {
+        transition: 0.1s;
+        background-color: rgba(0,0,0,0.3);
+    }
+
+    .download-button:active {
+        transition: 0.1s;
+        background-color: rgba(0,0,0,0.4);
+    }
+
+    img {
+        width: 4vw;
+        height: 4vw;
+
+        margin: 4vw;
+    }
 </style>
->>>>>>> d39808ef16a9011a57a343f613c2b56c2a4deac1
