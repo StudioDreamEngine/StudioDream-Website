@@ -1,4 +1,4 @@
-name: Build Project
+name: Build Website (Main)
 on: workflow_dispatch
 jobs:
   publish:
