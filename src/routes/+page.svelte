@@ -30,9 +30,3 @@
     <br />
     The engine will be licensed under EPL-2.0 and is currently being developed using Love2D and 3DreamEngine
 </p>
-
-<br />
-<h3>We dont know what to add here at the welcome page, the top pages has more stuff</h3>
-
-<br />
-<br />
