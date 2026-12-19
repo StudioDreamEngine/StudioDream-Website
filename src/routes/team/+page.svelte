@@ -11,12 +11,14 @@
 <title>The team</title>
 
 <h1>The Team</h1>
-<h3>Yup! we made this work! everythin!</h3>
+<br />
+<p>Yup! we made this work! everythin!</p>
+<h3>(Full credits, including licenses and contributors are in StudioDream itself)</h3>
 
 <div class="dev-container horiz-center">
     <h2>Mikl</h2>
     <img alt="Its me! Mikl!" class="dev-icon" src={Mikl} />
-    <p>Project artist, Mascot desing, Concept artist</p>
+    <p>Studio Interface, Graphics, General Support, Mascots</p>
 
     <div class="socials horiz-center">
         <h2>Socials</h2>
@@ -39,13 +41,13 @@
 <div class="dev-container horiz-center">
     <h2>Bloctans</h2>
     <img alt="Sup" class="dev-icon" src={Bloctans} />
-    <p>Project coder, basically made everything happend</p>
+    <p>Runtime, Studio Interface, The reason we're at this point</p>
 </div>
 
 <div>
     <h2>konadi</h2>
     <img alt="hiiiii :3" id="dev-icon" /> 
-    <p>Main tester, Launcher developer and general support</p>
+    <p>General support, Launcher creator, General Testing</p>
 
     <nav>
         <h2>Socials:</h2>
