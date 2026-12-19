@@ -81,7 +81,7 @@
                 ctx.filter = "blur(10px)" // Smooth blurring isnt possible without severe performance penalties.
             }
 
-            drawImage(ctx, image, posX * assumedWidth * 0.45, 0, Math.max(0.5 - Math.abs(posX/4), 0.3))
+            drawImage(ctx, image, posX * assumedWidth * 0.4, 0, Math.max(0.4 - Math.abs(posX/4), 0.25))
 
             x += 1
         });
@@ -130,6 +130,6 @@
 <style>
     canvas {
         width: 100%;
-        height: 40em;
+        height: 30em;
     }
 </style>

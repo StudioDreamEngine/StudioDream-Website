@@ -2,6 +2,9 @@
     import SimplifiedLogo from '#lib/assets/SimplifiedLogo.png';
     import {goto} from "$app/navigation";
 
+    /**
+	 * @param {string | URL | undefined} url
+	 */
     function OpenInNewTab(url) {
         // @ts-ignore
         window.open(url, '_blank').focus();
