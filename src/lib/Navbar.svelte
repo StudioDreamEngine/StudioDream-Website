@@ -11,9 +11,9 @@
 
     <button class="nav-entry" onclick={() => goto("/")}>Home</button>
     <button class="nav-entry" onclick={() => goto("/downloads")}>Download</button>
-    <button class="nav-entry" onclick={() => window.location = "https://docs.studiodream.dev/"}>Documentation</button>
+    <button class="nav-entry" onclick={() => {window.location = "https://docs.studiodream.dev/"}}>Documentation</button>
     <button class="nav-entry" onclick={() => goto("/team")}>The Team</button>
-    <button class="nav-entry" onclick={() => window.location = "https://github.com/StudioDreamEngine/StudioDream"}>GitHub</button>
+    <button class="nav-entry" onclick={() => {window.location = "https://github.com/StudioDreamEngine/StudioDream"}}>GitHub</button>
 </nav>
 
 <style>
@@ -82,15 +82,21 @@
         transition: 0.25s;
     }
 
-    @media screen and (max-width: 80em) {
+    @media screen and (max-width: 110em) {
 		nav {
 			width: 90vw !important;
-            height: 3em;
             transition: 0.25s;
 		}
+	}
 
+    @media screen and (max-width: 70em) {
         nav button {
             font-size: 1em !important;
         }
-	}
+
+        nav {
+            height: 3em;
+            transition: 0.25s;
+        }
+    }
 </style>

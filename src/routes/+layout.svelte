@@ -1,18 +1,41 @@
 <script>
 	import favicon from '#lib/assets/favicon.svg';
 	import Navbar from '#lib/Navbar.svelte';
-	import { scrollY } from '#lib/globals.js';
+	import { scrollY, showCarousel } from '#lib/globals.js';
 	import Banner from '#lib/Banner.svelte';
 
 	let { children } = $props();
 
+	/**
+	 * @param {{ target: { scrollTop: number; }; }} result
+	 */
 	function UpdateScroll(result) {
 		scrollY.set(result.target.scrollTop)
 	}
+
+	import Carousel from "#lib/Carousel.svelte";
+    
+    export const images = [
+        {
+            alt: "Cosmic timetraveler",
+            src: "1.png",
+            title: "!!!",
+        },
+		{
+            alt: "Cosmic timetraveler",
+            src: "2.png",
+            title: "!!!",
+        },
+		{
+            alt: "Cosmic timetraveler",
+            src: "3.png",
+            title: "!!!",
+        }
+    ]
 </script>
 
 <svelte:head>
-	<link rel="stylesheet" href="/style.css" />
+	<link rel="stylesheet" href="/app.css" />
 	<link rel="icon" href={favicon} />
 </svelte:head>
 
@@ -21,6 +44,12 @@
 		<Banner />
 		{@render children()}
 	</div>
+
+	{#if $showCarousel}
+		<br />
+		<Carousel {images} />
+		<div id="carousel-pad"></div>
+	{/if}
 </main>
 
 <Navbar />
@@ -39,8 +68,11 @@
 		}
 	}
 
+	#carousel-pad {
+		min-height: 50em
+	}
+
 	#main-inner {
-		min-height: 100em;
 		width: 100em;
 
 		overflow-x: hidden;
