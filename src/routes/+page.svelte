@@ -1,4 +1,4 @@
-<title>Welcome</title>
+<title>StudioDream - Welcome!</title>
 
 <script>
     import { onMount, onDestroy } from "svelte";

@@ -8,7 +8,7 @@
     import BlueskyIcon from '#lib/assets/Socials/Bluesky.png';
 </script>
 
-<title>The team</title>
+<title>StudioDream - The team</title>
 
 <h1>The Team</h1>
 <br />

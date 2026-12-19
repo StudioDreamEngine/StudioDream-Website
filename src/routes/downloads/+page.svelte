@@ -32,7 +32,7 @@
     })
 </script>
 
-<title>Download</title>
+<title>StudioDream - Download</title>
 
 <h1>Downloads</h1>
 <p>Download the latest StudioDream release here!</p>
