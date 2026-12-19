@@ -60,7 +60,7 @@
     }
 
     button p {
-        font-size: 1vw;
+        font-size: .75em;
     }
 
     button {
@@ -83,7 +83,8 @@
         padding: 1em;
 
         text-align: center;
-        width: 18vw;
+        height: 12em;
+        width: 12em;
         
         border: 3px solid rgba(0,0,0,0.2); 
         border-radius: 1em;
@@ -105,9 +106,9 @@
     }
 
     img {
-        width: 4vw;
-        height: 4vw;
+        width: 3em;
+        height: 3em;
 
-        margin: 4vw;
+        margin: 3em;
     }
 </style>
