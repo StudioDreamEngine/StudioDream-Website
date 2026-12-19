@@ -1,28 +1,20 @@
 <title>Welcome</title>
 
 <script>
-    import { Carousel, Controls, CarouselIndicators } from "flowbite-svelte";
-    import { scale } from "svelte/transition";
-    import { quintOut } from "svelte/easing";
-
-    const scaleAnimation = (node) => scale(node, { duration: 500, easing: quintOut });
-
-    export const images = [
-        {
-            alt: "Cosmic timetraveler",
-            src: "src/lib/assets/banner.png",
-            title: "!!!",
-        },
-        {
-            alt: "Cosmic timetraveler",
-            src: "src/lib/assets/banner.png",
-            title: "!!!",
-        }
-    ]
+    let NewVerEngine = $state("loading...")
+    import { onMount } from "svelte";
+    // thank you https://github.com/mkdocs/mkdocs/discussions/3407#discussioncomment-7096275
+    onMount(async () => {
+        const Url = 'https://api.github.com/repos/StudioDreamEngine/StudioDream/tags';
+        const response = await fetch(Url);
+        const tags = await response.json();
+        
+        NewVerEngine = tags[0].name;
+    })
 </script>
 
 <h1>Welcome to StudioDream!</h1>
-<h3>Current Version: 0.10 (Early Riser)</h3>
+<h3>Current Version: {NewVerEngine} (New Pitstop)</h3>
 
 <br />
 <p>
@@ -32,13 +24,6 @@
 </p>
 
 <h3 style="margin:1%;">We idk what to add here at the welcome page, the top pages has more stuff</h3>
-
-<div>
-    <Carousel {images} transition={scaleAnimation}>
-        <Controls />
-        <CarouselIndicators />
-    </Carousel>
-</div>
 
 <style>
 	span {
