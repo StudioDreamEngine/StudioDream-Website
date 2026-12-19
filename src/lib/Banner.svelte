@@ -36,7 +36,7 @@
 
         position: absolute;
         left: 50%;
-        top: -10em;
+        top: -14em;
         transform: translateX(-50%);
     }
 
