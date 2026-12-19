@@ -42,7 +42,7 @@
 	<meta property="og:description" content="StudioDream is an engine that is intended to take the accessibility of Roblox, along with the awesome features engines such as Godot provide (Like Resources and scenes), and package them together.
 	The engine will be licensed under EPL-2.0 and is currently being developed using Love2D and 3DreamEngine." />
 	<meta property="og:url" content="https://studiodream.dev/" />
-	<meta property="og:image" content="#lib/assets/banner.png" />
+	<meta property="og:image" content="https://studiodream.dev/assets/banner.png" />
 	<meta property="og:type" content="website" />
 	<meta name="theme-color" content="#1a1b75" />
 	<meta name="twitter:card" content="summary_large_image" />
