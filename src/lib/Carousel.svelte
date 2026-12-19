@@ -102,7 +102,7 @@
     onMount(() => {
         images.forEach((/** @type {{ src: string; }} */ element) => {
             let imageElement = new Image()
-            imageElement.src = "src/lib/assets/Carousel/"+element.src
+            imageElement.src = "Carousel/"+element.src
 
             // @ts-ignore
             imageElements.push(imageElement)
