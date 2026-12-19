@@ -24,7 +24,7 @@
     let time = 0;
     let lastTime = 0;
     let carouselOffset = 0;
-    let assumedWidth = 0;
+    let assumedWidth = 1920;
 
     /**
      * @param {number} index
@@ -103,9 +103,6 @@
         images.forEach((/** @type {{ src: string; }} */ element) => {
             let imageElement = new Image()
             imageElement.src = "Carousel/"+element.src
-            imageElement.onload = function() {
-                assumedWidth = imageElement.width
-            }
 
             // @ts-ignore
             imageElements.push(imageElement)
