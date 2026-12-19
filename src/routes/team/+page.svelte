@@ -23,14 +23,14 @@
     <div class="socials horiz-center">
         <h2>Socials</h2>
         <div class="socials-inner">
-            <a href="https://x.com/Its_Mikl">
+            <a target="_blank" href="https://x.com/Its_Mikl">
                 <img alt="Twitter" src={TwitterIcon}/>  
             </a>
-            <a href="https://bsky.app/profile/itsmikl.bsky.social">
+            <a target="_blank" href="https://bsky.app/profile/itsmikl.bsky.social">
                 <img alt="Twitter" src={BlueskyIcon}/>  
             </a>
 
-            <a href="https://github.com/Milk2010">
+            <a target="_blank" href="https://github.com/Milk2010">
                 <img alt="Twitter" src={GithubIcon}/>  
             </a>
         </div>
@@ -40,25 +40,35 @@
 
 <div class="dev-container horiz-center">
     <h2>Bloctans</h2>
-    <img alt="Sup" class="dev-icon" src={Bloctans} />
+    <img alt="Sup bro" class="dev-icon" src={Bloctans} />
     <p>Runtime, Studio Interface, The reason we're at this point</p>
+
+    <div class="socials horiz-center">
+        <h2>Socials</h2>
+        <div class="socials-inner">
+            <a target="_blank" href="https://github.com/bloctans">
+                <img alt="GitHub" src={GithubIcon}/>  
+            </a>
+        </div>
+    </div>
 </div>
 
-<div>
+<div class="dev-container horiz-center">
     <h2>konadi</h2>
-    <img alt="hiiiii :3" id="dev-icon" /> 
+    <img alt="hiiiii :3" class="dev-icon" /> 
     <p>General support, Launcher creator, General Testing</p>
 
-    <nav>
-        <h2>Socials:</h2>
-
-        <a href="https://bsky.app/profile/konadi.bsky.social">
-          <img id="socials_img" alt="Bluesky" src={BlueskyIcon}/>  
-        </a>
-        <a href="https://github.com/konadii">
-          <img id="socials_img" alt="GitHub" src={GithubIcon}/>  
-        </a>
-    </nav>
+    <div class="socials horiz-center">
+        <h2>Socials</h2>
+        <div class="socials-inner">
+            <a target="_blank" href="https://bsky.app/profile/konadi.bsky.social">
+                <img alt="Bluesky" src={BlueskyIcon}/>  
+            </a>
+            <a target="_blank" href="https://github.com/konadii">
+                <img alt="GitHub" src={GithubIcon}/>  
+            </a>
+        </div>
+    </div>
 </div>
 
 

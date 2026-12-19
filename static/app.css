@@ -20,7 +20,7 @@ button:hover {
     cursor:pointer;
 }
 
-p, h1, h2, h3 {
+p, h1, h2, h3, img {
     color: white;
     font-family: sans-serif;
 }

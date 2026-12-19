@@ -12,8 +12,10 @@
         // @ts-ignore
         window.open(url, '_blank').focus();
     }
+
     let NewVerEngine = $state("Loading...")
     let NewVerLauncher = $state("Loading...")
+
     // thank you https://github.com/mkdocs/mkdocs/discussions/3407#discussioncomment-7096275
     onMount(async () => {
         const Url = 'https://api.github.com/repos/StudioDreamEngine/StudioDream/tags';
@@ -21,15 +23,13 @@
         const tags = await response.json();
         
         NewVerEngine = tags[0].name;
-    })
-    onMount(async () => {
+
         const Url2 = 'https://api.github.com/repos/StudioDreamEngine/StudioDreamLauncher/tags';
         const response2 = await fetch(Url2);
         const tags2 = await response2.json();
         
         NewVerLauncher = tags2[0].name;
     })
-    
 </script>
 
 <title>Download</title>
@@ -38,7 +38,8 @@
 <p>Download the latest StudioDream release here!</p>
 <br /><br /><br />
 
-<h2>Launcher Downloads ({NewVerLauncher}) [Recommended]</h2>
+<h2>Latest Launcher ({NewVerLauncher})</h2>
+<h3>(Reccommended)</h3>
 
 <div class="layout horiz-center">
     <button class="download-button" onclick={() => {
