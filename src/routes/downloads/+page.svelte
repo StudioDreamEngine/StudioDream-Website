@@ -3,6 +3,7 @@
 
     import Tux from '#lib/assets/OS/Tux.png';
     import Window from '#lib/assets/OS/Window.png';
+    import { onMount } from "svelte";
 
     /**
 	 * @param {string} url
@@ -11,6 +12,24 @@
         // @ts-ignore
         window.open(url, '_blank').focus();
     }
+    let NewVerEngine = $state("Loading...")
+    let NewVerLauncher = $state("Loading...")
+    // thank you https://github.com/mkdocs/mkdocs/discussions/3407#discussioncomment-7096275
+    onMount(async () => {
+        const Url = 'https://api.github.com/repos/StudioDreamEngine/StudioDream/tags';
+        const response = await fetch(Url);
+        const tags = await response.json();
+        
+        NewVerEngine = tags[0].name;
+    })
+    onMount(async () => {
+        const Url2 = 'https://api.github.com/repos/StudioDreamEngine/StudioDreamLauncher/tags';
+        const response2 = await fetch(Url2);
+        const tags2 = await response2.json();
+        
+        NewVerLauncher = tags2[0].name;
+    })
+    
 </script>
 
 <title>Download</title>
@@ -19,7 +38,7 @@
 <p>Download the latest StudioDream release here!</p>
 <br /><br /><br />
 
-<h2>Launcher Downloads</h2>
+<h2>Launcher Downloads ({NewVerLauncher}) [Recommended]</h2>
 
 <div class="layout horiz-center">
     <button class="download-button" onclick={() => {
@@ -37,7 +56,7 @@
 </div>
 
 <br /><br /><br />
-<h2>Latest Release</h2>
+<h2>Latest Release ({NewVerEngine})</h2>
 
 <div class="layout horiz-center">
     <button class="download-button" onclick={() => {

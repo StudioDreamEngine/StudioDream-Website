@@ -4,8 +4,16 @@
     import { onMount, onDestroy } from "svelte";
     import { showCarousel  } from "#lib/globals.js";
 
-    onMount(() => {
+    let NewVerEngine = $state("Hold on")
+
+    onMount(async () => {
         showCarousel.set(true)
+
+        const Url = 'https://api.github.com/repos/StudioDreamEngine/StudioDream/tags';
+        const response = await fetch(Url);
+        const tags = await response.json();
+        
+        NewVerEngine = tags[0].name;
     })
 
     onDestroy(() => {
@@ -14,7 +22,7 @@
 </script>
 
 <h1>Welcome to StudioDream!</h1>
-<h3>Current Version: 0.10.1 (Next Pitstop)</h3>
+<h3>Current Version: {NewVerEngine} (New Pitstop)</h3>
 
 <br />
 <p style="text-align: center;">
