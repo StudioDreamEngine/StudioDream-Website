@@ -1,6 +1,11 @@
 <script>
     import SimplifiedLogo from '#lib/assets/SimplifiedLogo.png';
     import {goto} from "$app/navigation";
+
+    function OpenInNewTab(url) {
+        // @ts-ignore
+        window.open(url, '_blank').focus();
+    }
 </script>
 
 <nav>
@@ -11,9 +16,9 @@
 
     <button class="nav-entry" onclick={() => goto("/")}>Home</button>
     <button class="nav-entry" onclick={() => goto("/downloads")}>Download</button>
-    <button class="nav-entry" onclick={() => {window.location = "https://docs.studiodream.dev/"}}>Documentation</button>
+    <button class="nav-entry" onclick={() => {OpenInNewTab("https://docs.studiodream.dev/")}}>Documentation</button>
     <button class="nav-entry" onclick={() => goto("/team")}>The Team</button>
-    <button class="nav-entry" onclick={() => {window.location = "https://github.com/StudioDreamEngine/StudioDream"}}>GitHub</button>
+    <button class="nav-entry" onclick={() => {OpenInNewTab("https://github.com/StudioDreamEngine/StudioDream")}}>GitHub</button>
 </nav>
 
 <style>
